@@ -1,0 +1,31 @@
+{
+  "client_name": "Izous Device Probe",
+  "client_uri": "https://example.com/izous-lab",
+  "redirect_uris": [
+    "http://127.0.0.1:8765/callback"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token",
+    "urn:ietf:params:oauth:grant-type:device_code"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "private_key_jwt",
+  "token_endpoint_auth_signing_alg": "RS256",
+  "scope": "openid offline_access",
+  "client_id": "https://cdn.jsdelivr.net/gh/izouss/izous-cimd-lab@main/client26.json",
+  "jwks": {
+    "keys": [
+      {
+        "kty": "RSA",
+        "use": "sig",
+        "alg": "RS256",
+        "kid": "izous-lab-1",
+        "n": "iON3mTK_GlakUvWzk-7sLqCTN2yLmeIT3WtRlkmvj32sAt77d0lkn1ey9FW5N26Z_92oJ_yjtjXZvUIk5G0fF4ee-WF_UQXJ-3JHf1w_esgG5UhtePyhcLPF1DJ28RbrT4pceNdzBc8wqt1q_C2oz_N5D1ATHTCflTA92f7tNbjrZ3ONCFh8ar4Crwmn3aZc0QvaD18a-itIXIHKJk1XwFDBQnnZyyP83EwnCVC8_cvXVW-jt9S35k07BAolUtMyD-QTTXsR2WiCItxErEK9_HW4ouEmE2VZpOh7MjOZFlx0dHZHmUY2A-D8OK-aYW3rsQWI4oWXz2jzhrpk-QMfoQ",
+        "e": "AQAB"
+      }
+    ]
+  }
+}
