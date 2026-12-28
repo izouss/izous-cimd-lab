@@ -1,0 +1,12 @@
+{
+  "client_id": "https://cdn.jsdelivr.net/gh/izouss/izous-cimd-lab@main/client.json",
+  "client_name": "Izous Lab Client",
+  "client_uri": "https://example.com/izous-lab",
+  "redirect_uris": [
+    "http://127.0.0.1:8765/callback"
+  ],
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "none",
+  "scope": "openid offline_access world-id:sign-in world-id:notify world-id:read world-id:mole developer-portal:manage"
+}
