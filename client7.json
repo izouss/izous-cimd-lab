@@ -1,0 +1,17 @@
+{
+  "client_name": "Izous Claim Probe",
+  "client_uri": "https://example.com/izous-lab",
+  "redirect_uris": [
+    "http://127.0.0.1:8765/callback"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none",
+  "scope": "openid offline_access",
+  "client_id": "https://claude.ai/oauth/claude-code-client-metadata"
+}
