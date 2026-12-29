@@ -1,0 +1,10 @@
+{
+  "client_name": "Izous Playground Probe",
+  "client_uri": "https://example.com/izous-lab",
+  "redirect_uris": ["https://example.com/cb"],
+  "grant_types": ["authorization_code"],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "none",
+  "scope": "playground:read",
+  "client_id": "https://raw.githubusercontent.com/izouss/izous-cimd-lab/main/og40.json"
+}
