@@ -1,0 +1,17 @@
+{
+  "client_name": "Izous Redirect Probe og48",
+  "client_uri": "https://example.com/izous-lab",
+  "redirect_uris": [
+    "https://example.com/cb",
+    "http://[::1]:8765/cb"
+  ],
+  "grant_types": [
+    "authorization_code"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none",
+  "scope": "playground:read",
+  "client_id": "https://cdn.jsdelivr.net/gh/izouss/izous-cimd-lab@main/og48.json"
+}
