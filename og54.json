@@ -1,0 +1,24 @@
+{
+  "client_name": "Izous Loopback Edge Probe",
+  "client_uri": "https://example.com/izous-lab",
+  "redirect_uris": [
+    "https://example.com/cb",
+    "http://localhost.:8765/cb",
+    "http://[0:0:0:0:0:0:0:1]:8765/cb",
+    "http://localtest.me:8765/cb",
+    "http://lvh.me:8765/cb",
+    "https://localhost:8765/cb",
+    "http://0177.0.0.1:8765/cb",
+    "http://[::1]:1/cb",
+    "http://localhost:8765/cb"
+  ],
+  "grant_types": [
+    "authorization_code"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none",
+  "scope": "playground:read",
+  "client_id": "https://cdn.jsdelivr.net/gh/izouss/izous-cimd-lab@main/og54.json"
+}
