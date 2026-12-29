@@ -1,0 +1,25 @@
+{
+  "client_name": "Izous Loopback Diff Probe",
+  "client_uri": "https://example.com/izous-lab",
+  "redirect_uris": [
+    "http://127.1@evil.example/cb",
+    "http://127.1.evil.example/cb",
+    "http://evil.example/?u=http://127.1/cb",
+    "http://evil.example/#http://127.1/cb",
+    "http://0x7f000001/cb",
+    "http://[::ffff:7f00:1]/cb",
+    "http://0/cb",
+    "http://0.0.0.0/cb",
+    "http://[::1]/cb",
+    "http://127.0.0.2/cb"
+  ],
+  "grant_types": [
+    "authorization_code"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none",
+  "scope": "playground:read",
+  "client_id": "https://cdn.jsdelivr.net/gh/izouss/izous-cimd-lab@main/og53.json"
+}
